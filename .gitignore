@@ -1,0 +1,12 @@
+.DS_Store
+.env
+__pycache__/
+*.py[cod]
+
+# Private media, transcripts, generated analysis, and rendered output.
+data/
+output/
+transcripts.txt
+transcripts.json
+timing-overrides.json
+
